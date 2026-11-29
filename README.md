@@ -4,7 +4,7 @@ Which product lines, countries, customers and deal sizes drive sales? A two-page
 
 ## Data
 - 2,823 order-line records across 307 distinct order numbers, 109 products and 92 customers, 2003 to 2005.
-- The source was not recorded by the author. The column names (ORDERNUMBER, PRODUCTLINE, DEALSIZE, CUSTOMERNAME, YEAR_ID) and the counts match the public Kaggle "Sample Sales Data" by kyanyoga (https://www.kaggle.com/datasets/kyanyoga/sample-sales-data), which credits María Carina Roldán (Pentaho). The data is not copied into this repository.
+- The source was not recorded by the author. The column names (ORDERNUMBER, PRODUCTLINE, DEALSIZE, CUSTOMERNAME, YEAR_ID) and the counts match the public Kaggle "Sample Sales Data" by kyanyoga (https://www.kaggle.com/datasets/kyanyoga/sample-sales-data), which credits María Carina Roldán (Pentaho). The data is not published as a separate file. The Power BI file contains an embedded copy of it.
 - This is sample data, not real company results.
 - Currency is not specified in the data.
 
@@ -13,7 +13,8 @@ Which product lines, countries, customers and deal sizes drive sales? A two-page
 ![Customer Analysis page](images/6-customer-analysis.png)
 
 ## Contents
-- `images/`: saved images of the two report pages. The Power BI file is not published here.
+- `3-sales-customer-analysis.pbix`: the Power BI report file. Open it with Power BI Desktop.
+- `images/`: saved images of the two report pages.
 
 ## Method
 1. **Prepare (Power Query).** Cleaned types and values for consistency.
