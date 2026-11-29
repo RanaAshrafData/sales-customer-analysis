@@ -9,8 +9,8 @@ Which product lines, countries, customers and deal sizes drive sales? A two-page
 - Currency is not specified in the data.
 
 ## Report preview
-![Sales Performance page](images/1-sales-performance.png)
-![Customer Analysis page](images/2-customer-analysis.png)
+![Sales Performance page](images/5-sales-performance.png)
+![Customer Analysis page](images/6-customer-analysis.png)
 
 ## Contents
 - `images/`: saved images of the two report pages. The Power BI file is not published here.
